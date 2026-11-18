@@ -49,3 +49,45 @@ upcoming maintenance
 This application is being developed using Android Studio as part of the COM-437 Android Programming course at St. Leo University.
 
 Development will begin with the application layout and basic navigation.  Vehicle information entry, maintenance tracking, and local storage will be added.
+
+## Project Updates and Version Changelog
+
+### Version 0.1 – Initial Planning
+**Previous Updates**
+- Established the Vehicle Maintenance Tracker project goals and requirements.
+- Selected Java and XML for Android application development.
+- Planned VIN decoding through the NHTSA API.
+- Identified mileage tracking, maintenance records, service reminders, and local storage as core features.
+- Created the initial GitHub repository, README, and project Wiki.
+
+### Version 0.2 – Application Development
+**Previous Updates**
+- Developed the application's screens and navigation.
+- Implemented Room and SQLite for local vehicle and maintenance data.
+- Added support for multiple vehicles.
+- Integrated VIN decoding through the NHTSA API.
+- Implemented mileage tracking and maintenance schedules.
+- Added maintenance history and upcoming service reminders.
+
+### Version 0.3 – Testing and Improvements
+**Current Updates**
+- Completed all eight planned development stages.
+- Improved screen layouts, navigation, and scrolling.
+- Corrected VIN entry and dropdown menu behavior.
+- Added back buttons and adjusted screen headers.
+- Improved maintenance reminder displays.
+- Added the ability to exclude maintenance services that do not apply to a vehicle.
+- Verified that the application builds and runs in Android Studio.
+- Updated the GitHub README to reflect completed features.
+
+### Version 1.0 – Final Submission
+**Future Updates**
+- Complete final testing of application features.
+- Upload the Android Studio project to GitHub Classroom.
+- Verify the project files and README are accessible.
+- Complete the final project report and presentation.
+- Submit the completed application in Module 8.
+
+## Current Project Status
+
+The Vehicle Maintenance Tracker application has completed its planned development stages. The remaining tasks involve final testing, GitHub submission, and preparation of the final report and presentation.
