@@ -80,7 +80,7 @@ Development will begin with the application layout and basic navigation.  Vehicl
 - Verified that the application builds and runs in Android Studio.
 - Updated the GitHub README to reflect completed features.
 
-### Version 1.0 – Final Submission
+### Version 1.0 – Final Application
 **Future Updates**
 - Complete final testing of application features.
 - Upload the Android Studio project to GitHub Classroom.
