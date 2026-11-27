@@ -85,8 +85,6 @@ Development will begin with the application layout and basic navigation.  Vehicl
 - Complete final testing of application features.
 - Upload the Android Studio project to GitHub Classroom.
 - Verify the project files and README are accessible.
-- Complete the final project report and presentation.
-- Submit the completed application in Module 8.
 
 ## Current Project Status
 
